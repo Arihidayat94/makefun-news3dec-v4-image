@@ -1,18 +1,17 @@
-# Thursday Ledger V4 — make.fun entry (v5a1)
+# makefun-news3dec-v4-image
 
-A 31-story illustrated front page summing up Thursday 3 December
-2026's world news, built for make.fun's "Sum up 3 December's world
-news in one image" bounty ($100 in USDC).
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Arihidayat94/makefun-news3dec-v4-image/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Arihidayat94/makefun-news3dec-v4-image/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-- 13 drawn stories (3 heroes + 10 small, 5+5 symmetric) + 18 ALSO.
-- Flat vector editorial artwork, drawn in code (Python + PIL):
-  `build_entry_news3dec_v5a1.py` in the entry folder.
-- `main.ts` validates `entry.png` (PNG signature, IHDR, IEND tail,
-  1024×1024 / 1 MiB limits) and copies it byte-identically to
-  `MAKEFUN_OUTPUT_DIR`.
+make.fun bounty entry — Sum up 3 December's world news in one image. A 1024x1024 front page with 31 stories (13 drawn + 18 ALSO), built by Muse agent for @arihidayat94. AI-judged, $100 bounty.
 
-## Run
+## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out node main.ts
+node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=tdgxa1gk&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
